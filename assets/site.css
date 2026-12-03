@@ -1,0 +1,87 @@
+/* 全站共用：配色、基本樣式、頁首、頁尾。首頁與文件頁都載入這個檔案。 */
+/* 配色：每組有淺色與深色兩套。--sung/--sung2/--pnote 是播放器（影片上，永遠是暗底）裡用的顏色。 */
+/* 目前採用：G 原色海報（2026-11-05 選定）。沒有 JS 時也會套用：淺色為預設，系統深色時改用深色版。 */
+:root{--bg:#f7f7f2;--panel:#ffffff;--line:#dcdcd2;--text:#101828;--mute:#4f5666;--accent:#0047ab;--accent2:#b3261e;--ok:#2d7a3e;--note:#7a5600;--on-accent:#ffffff;--shadow:0 18px 40px rgba(0,0,0,.14);color-scheme:light;
+ --sung:#ffc83d;--sung2:#6fa0ff;--pnote:#ff8a7a;--unsung:#9a9a9a;--player:linear-gradient(135deg,#202024,#141416)}
+@media (prefers-color-scheme:dark){:root:not([data-mode]){--bg:#121316;--panel:#1b1d22;--line:#2c2f36;--text:#eef0f4;--mute:#a3a8b3;--accent:#6f9dff;--accent2:#ff8a7a;--ok:#7ad08a;--note:#ffc83d;--on-accent:#0a1430;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}}
+/* 0 原配色（對照用，只有深色） */
+[data-palette=orig]{--bg:#0d0f14;--panel:#161a22;--line:#262c38;--text:#e8eaf0;--mute:#8b93a5;--accent:#ff5c8a;--accent2:#5cc8ff;--ok:#5be39a;--note:#ffd166;--on-accent:#ffffff;--sung:#ff5c8a;--unsung:#ffffff;--sung2:#5cc8ff;--pnote:#ffd166;--player:linear-gradient(135deg,#1d2433,#2b1d2f);--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+/* A 和紙朱墨 */
+[data-palette=washi][data-mode=light]{--bg:#f6f0e4;--panel:#fffaf0;--line:#e3d8c4;--text:#241d16;--mute:#665a4c;--accent:#b8321f;--accent2:#2b5785;--ok:#3f7d4e;--note:#8a5a00;--on-accent:#ffffff;--shadow:0 18px 40px rgba(60,40,20,.18);color-scheme:light}
+[data-palette=washi][data-mode=dark]{--bg:#171410;--panel:#211d18;--line:#332c24;--text:#efe6d8;--mute:#a99c8a;--accent:#ff7b5e;--accent2:#8db5e3;--ok:#8fcf8f;--note:#e3b45a;--on-accent:#1a0f0a;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=washi]{--sung:#ff7f5a;--sung2:#8db5e3;--pnote:#e3b45a;--player:linear-gradient(135deg,#2a2420,#1b1714)}
+/* B 苔夜 */
+[data-palette=moss][data-mode=dark]{--bg:#0f1512;--panel:#17201b;--line:#26332c;--text:#e4ede7;--mute:#93a69a;--accent:#cbea4f;--accent2:#f2a65a;--ok:#7fd9a6;--note:#9fd8ff;--on-accent:#14200a;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=moss][data-mode=light]{--bg:#eef2ea;--panel:#fbfdf8;--line:#d5dfd0;--text:#17221b;--mute:#4f5f55;--accent:#4a7012;--accent2:#a8511a;--ok:#2f7a4c;--note:#1d5f8c;--on-accent:#ffffff;--shadow:0 18px 40px rgba(20,40,25,.16);color-scheme:light}
+[data-palette=moss]{--sung:#9ad12a;--sung2:#f2a65a;--pnote:#9fd8ff;--player:linear-gradient(135deg,#17221c,#0e1511)}
+/* C 琥珀燈 */
+[data-palette=amber][data-mode=dark]{--bg:#1b1511;--panel:#251d17;--line:#3b2f25;--text:#f4eadf;--mute:#b4a391;--accent:#ffa94d;--accent2:#5cc4b5;--ok:#9ed36a;--note:#c7b6ff;--on-accent:#2a1606;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=amber][data-mode=light]{--bg:#f9f1e6;--panel:#fffaf3;--line:#e8d9c5;--text:#2a1f16;--mute:#6c5a49;--accent:#a85407;--accent2:#0d7468;--ok:#4b7a1c;--note:#5b47b8;--on-accent:#ffffff;--shadow:0 18px 40px rgba(60,35,10,.18);color-scheme:light}
+[data-palette=amber]{--sung:#ff9a3d;--sung2:#5cc4b5;--pnote:#c7b6ff;--player:linear-gradient(135deg,#2a1e15,#18120e)}
+/* D 月白靛 */
+[data-palette=moon][data-mode=light]{--bg:#f1f3f6;--panel:#ffffff;--line:#d8dde6;--text:#15192a;--mute:#525c70;--accent:#3a35c9;--accent2:#0b7d6e;--ok:#2d8a4e;--note:#9c4a06;--on-accent:#ffffff;--shadow:0 18px 40px rgba(20,25,45,.14);color-scheme:light}
+[data-palette=moon][data-mode=dark]{--bg:#141416;--panel:#1d1d21;--line:#2c2c33;--text:#ececf1;--mute:#a2a3ae;--accent:#9a97ff;--accent2:#45cdb8;--ok:#6fd49a;--note:#f0b46c;--on-accent:#12112b;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=moon]{--sung:#9b98ff;--sung2:#45cdb8;--pnote:#f0b46c;--player:linear-gradient(135deg,#1c1c24,#121216)}
+/* E 螢光筆 */
+[data-palette=marker][data-mode=light]{--bg:#fbfaf5;--panel:#ffffff;--line:#e4e2d8;--text:#111111;--mute:#5a5a55;--accent:#111111;--accent2:#1f5fbf;--ok:#2e7d32;--note:#8a6d00;--on-accent:#ffe14d;--shadow:0 18px 40px rgba(0,0,0,.14);color-scheme:light}
+[data-palette=marker][data-mode=dark]{--bg:#121212;--panel:#1c1c1c;--line:#2e2e2e;--text:#f2f2ee;--mute:#a5a5a0;--accent:#ffe14d;--accent2:#8ab4ff;--ok:#7ad08a;--note:#ffb38a;--on-accent:#111111;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=marker]{--sung:#ffe14d;--sung2:#8ab4ff;--pnote:#ffb38a;--unsung:#a8a8a8;--player:linear-gradient(135deg,#232323,#121212)}
+/* F 深海青 */
+[data-palette=deepsea][data-mode=light]{--bg:#edf5f4;--panel:#fbfefe;--line:#cfe1df;--text:#0d2427;--mute:#48615f;--accent:#8a6400;--accent2:#0b6e73;--ok:#2f7a4c;--note:#a3461c;--on-accent:#ffffff;--shadow:0 18px 40px rgba(0,0,0,.14);color-scheme:light}
+[data-palette=deepsea][data-mode=dark]{--bg:#0a1a1c;--panel:#10262a;--line:#1d3a3f;--text:#e3f0ef;--mute:#8fb0ad;--accent:#e9c46a;--accent2:#7fd1c7;--ok:#8fd6a0;--note:#f4a582;--on-accent:#1a1405;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=deepsea]{--sung:#f0cf72;--sung2:#7fd1c7;--pnote:#f4a582;--unsung:#9c9c9c;--player:linear-gradient(135deg,#0f2a2e,#08171a)}
+/* G 原色海報 */
+[data-palette=bauhaus][data-mode=light]{--bg:#f7f7f2;--panel:#ffffff;--line:#dcdcd2;--text:#101828;--mute:#4f5666;--accent:#0047ab;--accent2:#b3261e;--ok:#2d7a3e;--note:#7a5600;--on-accent:#ffffff;--shadow:0 18px 40px rgba(0,0,0,.14);color-scheme:light}
+[data-palette=bauhaus][data-mode=dark]{--bg:#121316;--panel:#1b1d22;--line:#2c2f36;--text:#eef0f4;--mute:#a3a8b3;--accent:#6f9dff;--accent2:#ff8a7a;--ok:#7ad08a;--note:#ffc83d;--on-accent:#0a1430;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=bauhaus]{--sung:#ffc83d;--sung2:#6fa0ff;--pnote:#ff8a7a;--unsung:#9a9a9a;--player:linear-gradient(135deg,#202024,#141416)}
+/* H 石板橘 */
+[data-palette=slate][data-mode=light]{--bg:#eceff1;--panel:#fafbfc;--line:#d3d9de;--text:#1c2329;--mute:#4d5861;--accent:#b23a06;--accent2:#1f6f8b;--ok:#2d7a3e;--note:#6e5600;--on-accent:#ffffff;--shadow:0 18px 40px rgba(0,0,0,.14);color-scheme:light}
+[data-palette=slate][data-mode=dark]{--bg:#1b2024;--panel:#232a2f;--line:#353e45;--text:#eef1f3;--mute:#a6b1ba;--accent:#ff8c42;--accent2:#7cc4dd;--ok:#86d39a;--note:#ffd36e;--on-accent:#2a1200;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=slate]{--sung:#ff8c42;--sung2:#7cc4dd;--pnote:#ffd36e;--unsung:#ffffff;--player:linear-gradient(135deg,#262c31,#171b1e)}
+/* I 酒紅金 */
+[data-palette=wine][data-mode=light]{--bg:#f8f1ee;--panel:#fffaf8;--line:#e8d6d0;--text:#2a1216;--mute:#6e4f55;--accent:#7d1f2e;--accent2:#6b5000;--ok:#3d6b2a;--note:#1d5f8c;--on-accent:#ffffff;--shadow:0 18px 40px rgba(0,0,0,.14);color-scheme:light}
+[data-palette=wine][data-mode=dark]{--bg:#1a0e11;--panel:#24141a;--line:#3a2229;--text:#f5e8ea;--mute:#bda1a7;--accent:#e8b04b;--accent2:#8fc6e8;--ok:#9fd39a;--note:#a8d8b9;--on-accent:#2a1a00;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=wine]{--sung:#f0c060;--sung2:#8fc6e8;--pnote:#a8d8b9;--unsung:#939393;--player:linear-gradient(135deg,#2a141a,#160a0d)}
+/* J 晨霧薄荷 */
+[data-palette=mint][data-mode=light]{--bg:#eef6f2;--panel:#fbfffd;--line:#d0e3da;--text:#102620;--mute:#46605a;--accent:#0b7a5e;--accent2:#b4471c;--ok:#2f7a4c;--note:#6d4bb0;--on-accent:#ffffff;--shadow:0 18px 40px rgba(0,0,0,.14);color-scheme:light}
+[data-palette=mint][data-mode=dark]{--bg:#111a18;--panel:#18241f;--line:#263630;--text:#e6f2ed;--mute:#97ada5;--accent:#5fd4b0;--accent2:#ff9e6b;--ok:#8fd6a0;--note:#c4b1ff;--on-accent:#062019;--shadow:0 20px 60px rgba(0,0,0,.5);color-scheme:dark}
+[data-palette=mint]{--sung:#6fe0bd;--sung2:#ff9e6b;--pnote:#c4b1ff;--unsung:#979797;--player:linear-gradient(135deg,#16241f,#0d1613)}
+/* 由配色衍生的淺色底（提示框、目錄選取等），換配色時會自動跟著變 */
+:root{--panel2:color-mix(in srgb,var(--text) 6%,var(--panel));--soft-b:color-mix(in srgb,var(--accent) 11%,var(--panel));--soft-r:color-mix(in srgb,var(--accent2) 11%,var(--panel));--soft-y:color-mix(in srgb,var(--sung) 22%,var(--panel));--soft-g:color-mix(in srgb,var(--ok) 13%,var(--panel))}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 "Noto Sans TC","PingFang TC","Hiragino Sans",system-ui,sans-serif;overflow-wrap:break-word}
+a{color:var(--accent2);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.shell{max-width:1080px;margin-left:auto;margin-right:auto;padding-left:16px;padding-right:16px}
+
+/* 頁首（全站相同） */
+.topbar{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+@supports (backdrop-filter:blur(1px)){.topbar{background:color-mix(in srgb,var(--bg-t,var(--bg)) 86%,transparent);backdrop-filter:blur(10px)}}
+.topin{display:flex;align-items:center;gap:6px 20px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.03em;color:var(--text);text-decoration:none;white-space:nowrap}
+.mark{width:28px;height:28px;flex:none;display:block}
+.sitenav{display:flex;flex-wrap:wrap;gap:2px;margin-left:auto;font-size:14.5px}
+.sitenav a{padding:4px 10px;color:var(--mute);text-decoration:none;white-space:nowrap;border-radius:999px}
+.sitenav a:hover{color:var(--text);background:var(--panel2)}
+.sitenav a[aria-current=page]{color:var(--text);font-weight:700;border-radius:0;box-shadow:inset 0 -3px 0 var(--accent2)}
+.langsw{display:inline-flex;padding:3px;background:var(--panel);border:1px solid var(--line);border-radius:999px}
+.langsw button{padding:3px 12px;border:0;border-radius:999px;background:none;color:var(--mute);font:inherit;font-size:13.5px;line-height:1.5;cursor:pointer}
+.langsw button[aria-pressed=true]{background:var(--text);color:var(--bg);font-weight:700}
+@media (max-width:640px){
+ .topin{justify-content:space-between}
+ .brand{font-size:15px;gap:8px}.brand .mark{width:24px;height:24px}
+ .langsw button{padding:3px 8px;font-size:12.5px}
+ .sitenav{order:3;width:100%;margin:0}
+}
+
+/* 頁尾（全站相同） */
+.sitefoot{border-top:1px solid var(--line);padding:32px 0 44px;color:var(--mute);font-size:13.5px;line-height:1.75}
+.sitefoot .shell{display:grid;gap:10px}
+.sitefoot nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14.5px}
+.sitefoot p{margin:0}
+.sitefoot .fbrand{display:flex;align-items:center;gap:8px;font-weight:800;color:var(--text)}
+.sitefoot .mark{width:22px;height:22px}

@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隱私權政策 · 伴唱字幕 LyriLayer</title>
+<meta name="description" content="伴唱字幕 LyriLayer 與 LyricEngine（本機工具）處理哪些資料、存在哪裡，以及會連線到哪裡。">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/icon-128.png">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/doc.css">
+<script src="../assets/doc.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="shell topin">
+ <a class="brand" data-site-route href="./"><img class="mark" src="../assets/icon.svg" alt="" width="28" height="28"><span data-l="zh" lang="zh-Hant">伴唱字幕 LyriLayer</span><span data-l="en" lang="en">LyriLayer</span><span data-l="ja" lang="ja">LyriLayer</span></a>
+ <div class="langsw" role="group" aria-label="語言 Language 言語"><button type="button" data-set="zh" lang="zh-Hant" aria-pressed="true">中文</button><button type="button" data-set="en" lang="en" aria-pressed="false">EN</button><button type="button" data-set="ja" lang="ja" aria-pressed="false">日本語</button></div>
+</div></header>
+
+<main>
+<article id="zh" lang="zh-Hant" data-l="zh">
+<header class="shell dochero">
+ <div>
+  <p class="eyebrow">說明文件</p>
+  <h1>隱私權政策</h1>
+  <p class="lead">本政策說明伴唱字幕 LyriLayer（以下稱「本擴充套件」）與 LyricEngine 會處理哪些資料、存放在哪裡，以及是否傳送給他人。</p>
+  <p class="updated">最後更新：2026 年 12 月 3 日</p>
+ </div>
+ <div class="deco" aria-hidden="true"><img src="../assets/icon.svg" alt="" width="132" height="132"><span class="wline"><i></i></span><span class="wline s"><i></i></span></div>
+</header>
+<div class="shell docgrid">
+ <aside class="toc"><details><summary>本頁目錄</summary><ol>
+  <li><a href="#zh-1"><span class="n">1</span>我們處理的資料</a></li>
+  <li><a href="#zh-2"><span class="n">2</span>權限與用途</a></li>
+  <li><a href="#zh-3"><span class="n">3</span>第三方服務：LRCLIB</a></li>
+  <li><a href="#zh-4"><span class="n">4</span>LyricEngine</a></li>
+  <li><a href="#zh-5"><span class="n">5</span>資料保存與刪除</a></li>
+  <li><a href="#zh-6"><span class="n">6</span>資料分享</a></li>
+  <li><a href="#zh-7"><span class="n">7</span>兒童</a></li>
+  <li><a href="#zh-8"><span class="n">8</span>政策變更</a></li>
+  <li><a href="#zh-9"><span class="n">9</span>聯絡方式</a></li>
+ </ol></details></aside>
+ <div class="doc">
+  <p class="kplabel">重點摘要</p>
+  <ul class="keypoints">
+   <li><strong>不需要帳號</strong>沒有分析、追蹤或廣告程式。</li>
+   <li><strong>聲音不會上傳</strong>只交給同一台電腦上的 LyricEngine（本機工具）處理。</li>
+   <li><strong>作品存在你的瀏覽器</strong>字幕作品、歌曲庫與設定都只在本機。</li>
+   <li><strong>搜尋歌詞時連線到 LRCLIB</strong>傳送歌名、歌手與應用識別。本機工具另外連線取得安裝檔、執行環境與模型。</li>
+  </ul>
+
+  <section class="sec" id="zh-flow">
+   <p class="kplabel">資料怎麼走</p>
+   <figure class="flow">
+    <div class="pc"><span class="pclabel">你的電腦</span>
+     <div class="node"><b>LyricEngine</b><small>本機工具，對齊時間</small></div>
+     <div class="arrow"><span>聲音、歌詞<br>時間結果</span></div>
+     <div class="node"><b>伴唱字幕 LyriLayer</b><small>YouTube 分頁上的擴充套件</small></div>
+    </div>
+    <div class="arrow out"><span>歌名、歌手與應用識別</span></div>
+    <div class="node ext"><b>LRCLIB</b><small>公開歌詞資料庫</small></div>
+    <figcaption>製作時的音訊在電腦上處理。圖中所示的對外連線是歌詞搜尋。</figcaption>
+   </figure>
+  </section>
+
+  <section class="sec" id="zh-1">
+   <h2><span class="num">1</span>我們處理的資料</h2>
+   <div class="datacards">
+    <div class="dc"><h3>分頁的聲音 <span class="chip ok">不會上傳</span></h3><dl>
+     <dt>何時取得</dt><dd>只在你開始 AI 製作並同意分享分頁聲音之後</dd>
+     <dt>用途</dt><dd>由 LyricEngine 對齊歌詞時間</dd>
+     <dt>存放</dt><dd>只送到同一台電腦上的 LyricEngine；處理期間暫存在電腦上（見第 5 節）</dd></dl></div>
+    <div class="dc"><h3>你貼上、匯入或採用的歌詞 <span class="chip local">存在瀏覽器</span></h3><dl>
+     <dt>何時取得</dt><dd>你提供歌詞時</dd>
+     <dt>用途</dt><dd>製作字幕</dd>
+     <dt>存放</dt><dd>存在瀏覽器的本機儲存空間，並交給 LyricEngine 處理</dd></dl></div>
+    <div class="dc"><h3>影片標題與影片 ID <span class="chip out">歌名、歌手送往 LRCLIB</span></h3><dl>
+     <dt>何時取得</dt><dd>字幕面板擷取目前 YouTube 影片的標題，並從影片網址取得 ID。</dd>
+     <dt>用途</dt><dd>從影片標題推測歌名與歌手，供你核對或修改後搜尋歌詞。影片 ID 用於儲存與重新開啟對應的本機字幕作品。</dd>
+     <dt>存放</dt><dd>影片 ID 留在瀏覽器本機。搜尋時傳送的資料見第 3 節。</dd></dl></div>
+    <div class="dc"><h3>字幕作品、歌曲庫、個人讀音字典與設定 <span class="chip local">存在瀏覽器</span></h3><dl>
+     <dt>何時取得</dt><dd>你製作或修改時</dd>
+     <dt>用途</dt><dd>讓你之後重新開啟、編輯與匯出</dd>
+     <dt>存放</dt><dd>只存在瀏覽器的本機儲存空間</dd></dl></div>
+   </div>
+   <p>LyriLayer 不讀取 Chrome 的瀏覽歷史清單。</p>
+   <div class="callout ok"><span class="tag">沒有</span><p>本擴充套件不會要求你提供姓名、電子郵件或帳號，也沒有任何分析、追蹤、錯誤回報或廣告程式。</p></div>
+  </section>
+
+  <section class="sec" id="zh-2">
+   <h2><span class="num r">2</span>權限與用途</h2>
+   <dl class="perms">
+    <div><dt>在 youtube.com 上執行</dt><dd>在播放器上顯示字幕面板與卡拉 OK 字幕，並讀取影片標題來建議歌詞搜尋。</dd></div>
+    <div><dt>擷取分頁聲音、背景文件<br><code>tabCapture</code> <code>offscreen</code></dt><dd>你同意後，擷取並轉換目前分頁的聲音，讓你在處理時可以繼續看影片。</dd></div>
+    <div><dt>與本機程式通訊<br><code>nativeMessaging</code></dt><dd>把聲音和歌詞交給同一台電腦上的 LyricEngine，並取回時間結果。</dd></div>
+    <div><dt>儲存空間<br><code>storage</code></dt><dd>把字幕作品與設定存在瀏覽器本機。</dd></div>
+    <div><dt>目前分頁、右鍵選單<br><code>activeTab</code> <code>contextMenus</code></dt><dd>點工具列按鈕時操作目前的 YouTube 分頁；提供「取消本分頁 AI 工作」選項。</dd></div>
+    <div><dt>連線到 lrclib.net</dt><dd>搜尋歌詞（見第 3 節）。</dd></div>
+   </dl>
+   <p>Chrome 的分頁分享介面也會提供影片軌。LyriLayer 只用該軌確認選到目前的 YouTube 分頁，音訊處理只讀取聲音，影片畫面不會寫入處理檔或傳送給本機橋接。</p>
+  </section>
+
+  <section class="sec" id="zh-3">
+   <h2><span class="num y">3</span>第三方服務：LRCLIB</h2>
+   <p>你在歌詞畫面搜尋或確認來源並搜尋時，本擴充套件會連線到公開歌詞資料庫 <a href="https://lrclib.net/">LRCLIB</a>。部分 AI 流程也會觸發這項搜尋。</p>
+   <div class="cards">
+    <div class="card tr"><h3>會傳送</h3><ul class="marks send"><li>歌名與歌手名稱</li><li>本擴充套件的名稱、版本與官網網址（識別用）</li><li>一般的網路連線資訊</li></ul></div>
+    <div class="card tg"><h3>不會傳送</h3><ul class="marks no"><li>Cookie 與來源網址</li><li>製作用的聲音</li><li>你輸入的歌詞</li></ul></div>
+   </div>
+   <p>LRCLIB 如何處理這些資訊，依 LRCLIB 自己的政策為準。</p>
+  </section>
+
+  <section class="sec" id="zh-4">
+   <h2><span class="num">4</span>LyricEngine（本機工具）</h2>
+   <p>LyricEngine 0.14.0 在同一台電腦上辨識並對齊音訊與你提供的歌詞。擴充套件透過 Chrome 的 Native Messaging 與本機橋接通訊，橋接限授權擴充套件連線。</p>
+   <ul>
+    <li>Mac 安裝與更新會從網站／GitHub Releases 取得工具、可攜 Python 與 FFmpeg。基礎執行環境，以及選配的人聲分離與 NextFire 執行環境，使用 PyPI 上已鎖定的套件。</li>
+    <li>Windows x64 離線候選包內含工具、可攜 Python、FFmpeg 及基礎 CPU 執行環境所需的 wheels。基礎工具安裝使用隨包檔案。選配人聲分離會從 PyPI 取得獨立執行環境的套件。</li>
+    <li>選擇下載模型時，Qwen、Mac 的 Whisper MLX 及 NextFire 來自 Hugging Face，Windows 的 Whisper 來自 OpenAI 的模型主機，htdemucs 來自 Meta 的 Demucs 下載主機。</li>
+    <li>NextFire 在下載前要求明確同意，並在本機記錄已同意的模型與修訂版本。模型修訂變更時會重新詢問。</li>
+   </ul>
+   <p>下載主機會收到 IP 位址和檔案或套件請求等連線資訊。歌曲處理在本機執行，下載請求不含音訊、使用者提供的歌詞或作品。</p>
+  </section>
+
+  <section class="sec" id="zh-5">
+   <h2><span class="num r">5</span>資料保存與刪除</h2>
+   <div class="cards">
+    <div class="card tb"><h3>字幕作品與設定</h3><p>保存在瀏覽器裡，可以在擴充套件中刪除；移除本擴充套件時也會一併刪除。需要保留的作品，請先匯出備份。</p></div>
+    <div class="card ty"><h3>處理用的暫存檔</h3><p>聲音和處理時產生的檔案（轉檔後的音訊、分離出的人聲、辨識結果與記錄檔）會暫存在系統的暫存資料夾。</p>
+     <p class="sub">這些時候會刪除</p><ul class="marks del"><li>開始下一個工作</li><li>按下「清除本次音訊」</li><li>關閉或離開該分頁</li><li>LyricEngine 正常結束</li></ul>
+     <p class="sub">這些時候會留下</p><ul class="marks keep"><li>取消工作時，方便你重試</li><li>程式被強制結束時，可能留到系統清理暫存資料夾</li></ul></div>
+   </div>
+   <div class="callout"><span class="tag">本機資料</span><p>分頁音訊、你提供的歌詞與字幕作品，由擴充套件及本機工具在你的電腦上處理與保存。歌詞搜尋會向 LRCLIB 傳送第 3 節所列的資訊。</p></div>
+   <p>下載進度及安裝記錄保存在本機。未完成的模型下載可能保留部分檔案以續傳。Mac 安裝程式正常退出時會清除下載暫存；Windows 安裝程式通常清除安裝暫存，回復失敗時可能保留以供修復。取消或中斷選配安裝也可能留下未使用的執行環境檔案。卸載本機工具會保留共用和自訂模型。</p>
+  </section>
+
+  <section class="sec" id="zh-6">
+   <h2><span class="num y">6</span>資料分享</h2>
+   <p>我們不會出售或出租使用者資料。擴充套件擷取的音訊、你提供的歌詞全文與字幕作品均在本機處理。歌詞搜尋時會依第 3 節向 LRCLIB 傳送搜尋條件與應用識別資訊。</p>
+   <p>LyriLayer 使用從 Google API 取得的資訊時，遵循 Chrome 線上應用程式商店的使用者資料政策，包括<a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">用途限制（Limited Use）規定</a>。</p>
+  </section>
+
+  <section class="sec" id="zh-7">
+   <h2><span class="num">7</span>兒童</h2>
+   <p>本擴充套件並非針對兒童設計。擴充套件如何處理資料請見第 1 至 6 節。</p>
+  </section>
+
+  <section class="sec" id="zh-8">
+   <h2><span class="num r">8</span>政策變更</h2>
+   <p>本政策如有變更，會更新本頁與上方的「最後更新」日期。</p>
+  </section>
+
+  <section class="sec" id="zh-9">
+   <h2><span class="num y">9</span>聯絡方式</h2>
+   <div class="contact contact-stacked"><p>如對本隱私權政策或 LyriLayer 的資料處理方式有疑問，請透過下方信箱聯絡我們。我們會使用你的電子郵件地址和來信內容處理並回覆詢問。</p><a class="btn" href="mailto:lyricsuite.dev@gmail.com">lyricsuite.dev@gmail.com</a></div>
+   <p>本隱私權頁由 GitHub Pages 託管。你瀏覽本頁時，GitHub 會出於安全目的記錄並保存訪客 IP 位址。<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">查看 GitHub Pages 的資料收集說明</a>。</p>
+  </section>
+
+ </div>
+</div>
+</article>
+
+<article id="en" lang="en" data-l="en">
+<header class="shell dochero">
+ <div>
+  <p class="eyebrow">DOCS</p>
+  <h1>Privacy Policy</h1>
+  <p class="lead">This policy explains what data LyriLayer ("the extension") and LyricEngine handle, where it is kept, and whether it is shared.</p>
+  <p class="updated">Last updated: December 3, 2026</p>
+ </div>
+ <div class="deco" aria-hidden="true"><img src="../assets/icon.svg" alt="" width="132" height="132"><span class="wline"><i></i></span><span class="wline s"><i></i></span></div>
+</header>
+<div class="shell docgrid">
+ <aside class="toc"><details><summary>ON THIS PAGE</summary><ol>
+  <li><a href="#en-1"><span class="n">1</span>Data we handle</a></li>
+  <li><a href="#en-2"><span class="n">2</span>Permissions</a></li>
+  <li><a href="#en-3"><span class="n">3</span>LRCLIB</a></li>
+  <li><a href="#en-4"><span class="n">4</span>LyricEngine</a></li>
+  <li><a href="#en-5"><span class="n">5</span>Retention and deletion</a></li>
+  <li><a href="#en-6"><span class="n">6</span>Sharing</a></li>
+  <li><a href="#en-7"><span class="n">7</span>Children</a></li>
+  <li><a href="#en-8"><span class="n">8</span>Changes</a></li>
+  <li><a href="#en-9"><span class="n">9</span>Contact</a></li>
+ </ol></details></aside>
+ <div class="doc">
+  <p class="kplabel">AT A GLANCE</p>
+  <ul class="keypoints">
+   <li><strong>No account</strong>No analytics, tracking, or advertising code.</li>
+   <li><strong>Audio is never uploaded</strong>It is processed only by LyricEngine (local tool) on the same computer.</li>
+   <li><strong>Projects stay in your browser</strong>Subtitle projects, the song library, and settings are stored locally.</li>
+   <li><strong>Lyrics searches connect to LRCLIB</strong>The request sends the song title, artist, and app identification. The local tool separately connects to download installer files, runtimes, and models.</li>
+  </ul>
+
+  <section class="sec" id="en-flow">
+   <p class="kplabel">HOW DATA MOVES</p>
+   <figure class="flow">
+    <div class="pc"><span class="pclabel">Your computer</span>
+     <div class="node"><b>LyricEngine</b><small>Local tool that times the lyrics</small></div>
+     <div class="arrow"><span>Audio, lyrics<br>timing</span></div>
+     <div class="node"><b>LyriLayer</b><small>Extension on the YouTube tab</small></div>
+    </div>
+    <div class="arrow out"><span>Song title, artist, and app identification</span></div>
+    <div class="node ext"><b>LRCLIB</b><small>Public lyrics database</small></div>
+    <figcaption>Audio is processed on your computer. The diagram shows the connection to LRCLIB for lyrics searches.</figcaption>
+   </figure>
+  </section>
+
+  <section class="sec" id="en-1">
+   <h2><span class="num">1</span>Data we handle</h2>
+   <div class="datacards">
+    <div class="dc"><h3>Tab audio <span class="chip ok">Never uploaded</span></h3><dl>
+     <dt>When</dt><dd>Only after you start AI production and approve sharing the tab's audio</dd>
+     <dt>Purpose</dt><dd>Timing the lyrics with LyricEngine</dd>
+     <dt>Where it goes</dt><dd>Sent only to LyricEngine on the same computer; kept temporarily during processing (see section 5)</dd></dl></div>
+    <div class="dc"><h3>Lyrics you paste, import, or adopt <span class="chip local">In your browser</span></h3><dl>
+     <dt>When</dt><dd>When you provide lyrics</dd>
+     <dt>Purpose</dt><dd>Making subtitles</dd>
+     <dt>Where it goes</dt><dd>Stored in the browser's local storage and passed to LyricEngine</dd></dl></div>
+    <div class="dc"><h3>Video title and ID <span class="chip out">Title and artist go to LRCLIB</span></h3><dl>
+     <dt>When</dt><dd>The subtitle panel reads the current YouTube video’s title and takes its ID from the video URL.</dd>
+     <dt>Purpose</dt><dd>The title suggests a song and artist you can review or edit for lyrics searches. The video ID is used to save and reopen the matching local subtitle project.</dd>
+     <dt>Where it goes</dt><dd>The video ID stays in your browser’s local storage. Section 3 explains what is sent in a search.</dd></dl></div>
+    <div class="dc"><h3>Subtitle projects, song library, personal reading dictionary, and settings <span class="chip local">In your browser</span></h3><dl>
+     <dt>When</dt><dd>When you create or edit them</dd>
+     <dt>Purpose</dt><dd>Reopening, editing, and exporting</dd>
+     <dt>Where it goes</dt><dd>Stored only in the browser's local storage</dd></dl></div>
+   </div>
+   <p>LyriLayer does not read Chrome’s browsing history list.</p>
+   <div class="callout ok"><span class="tag">None</span><p>The extension does not ask for your name, email address, or an account, and contains no analytics, tracking, error reporting, or advertising code.</p></div>
+  </section>
+
+  <section class="sec" id="en-2">
+   <h2><span class="num r">2</span>Permissions</h2>
+   <dl class="perms">
+    <div><dt>Run on youtube.com</dt><dd>Show the subtitle panel and karaoke subtitles over the player, and read the video title to suggest a lyrics search.</dd></div>
+    <div><dt>Capture tab audio, offscreen document<br><code>tabCapture</code> <code>offscreen</code></dt><dd>After you approve, capture and convert the current tab's audio while you keep watching.</dd></div>
+    <div><dt>Talk to a local program<br><code>nativeMessaging</code></dt><dd>Pass the audio and lyrics to LyricEngine on the same computer and receive the timing.</dd></div>
+    <div><dt>Storage<br><code>storage</code></dt><dd>Save subtitle projects and settings locally in the browser.</dd></div>
+    <div><dt>Current tab, context menu<br><code>activeTab</code> <code>contextMenus</code></dt><dd>Act on the current YouTube tab when you click the toolbar button; provide a "取消本分頁 AI 工作" (cancel this tab's AI job) menu item.</dd></div>
+    <div><dt>Access to lrclib.net</dt><dd>Search for lyrics (see section 3).</dd></div>
+   </dl>
+   <p>Chrome’s tab-sharing prompt also supplies a video track. LyriLayer uses that track to verify the current YouTube tab. It processes only the audio and does not write video frames to job files or send them to the local bridge.</p>
+  </section>
+
+  <section class="sec" id="en-3">
+   <h2><span class="num y">3</span>Third-party service: LRCLIB</h2>
+   <p>The extension contacts the public lyrics database <a href="https://lrclib.net/">LRCLIB</a> when you search for lyrics or confirm the source and search. Some AI workflows also trigger this lookup.</p>
+   <div class="cards">
+    <div class="card tr"><h3>Sent</h3><ul class="marks send"><li>Song title and artist name</li><li>The extension's name, version, and website address, for identification</li><li>Ordinary network connection information</li></ul></div>
+    <div class="card tg"><h3>Not sent</h3><ul class="marks no"><li>Cookies or referrer</li><li>Production audio</li><li>Lyrics you entered</li></ul></div>
+   </div>
+   <p>LRCLIB handles this information under its own policy.</p>
+  </section>
+
+  <section class="sec" id="en-4">
+   <h2><span class="num">4</span>LyricEngine (local tool)</h2>
+   <p>LyricEngine 0.14.0 recognizes and aligns audio and the lyrics you provide on the same computer. The extension reaches the local bridge over Chrome Native Messaging. The bridge accepts authorized extension connections.</p>
+   <ul>
+    <li>Mac installation and updates use this site and GitHub Releases for the tool, portable Python, and FFmpeg. The base runtime and the optional vocal separation and NextFire runtimes use locked packages from PyPI.</li>
+    <li>The Windows x64 offline candidate includes the tool, portable Python, FFmpeg, and the wheels for its base CPU runtime. Base installation uses those bundled files. Optional vocal separation obtains separate runtime packages from PyPI.</li>
+    <li>When you choose to download models, Qwen, Whisper MLX for Mac, and NextFire come from Hugging Face. Whisper for Windows comes from OpenAI’s model host, and htdemucs comes from Meta’s Demucs download host.</li>
+    <li>NextFire requires explicit consent before downloading. The tool keeps a local record of the accepted model and revision, and asks again when the revision changes.</li>
+   </ul>
+   <p>Download services receive connection information such as your IP address and the file or package requested. Song processing runs locally. Download requests contain no audio, lyrics you supplied, or projects.</p>
+  </section>
+
+  <section class="sec" id="en-5">
+   <h2><span class="num r">5</span>Retention and deletion</h2>
+   <div class="cards">
+    <div class="card tb"><h3>Subtitle projects and settings</h3><p>They stay in your browser. Delete them in the extension, or remove the extension to delete them all. Export a backup first if you want to keep them.</p></div>
+    <div class="card ty"><h3>Temporary processing files</h3><p>The audio and files created from it (converted audio, separated vocals, recognition results, and logs) are kept in the system's temporary folder.</p>
+     <p class="sub">Deleted when</p><ul class="marks del"><li>You start the next job</li><li>You click "清除本次音訊" (clear this audio)</li><li>You close or leave the tab</li><li>LyricEngine exits normally</li></ul>
+     <p class="sub">Kept when</p><ul class="marks keep"><li>You cancel a job, so you can retry</li><li>The program is forcibly terminated; they may remain until the system cleans its temporary folder</li></ul></div>
+   </div>
+   <div class="callout"><span class="tag">On-device data</span><p>The extension and local tool process and store tab audio, lyrics you provide, and subtitle projects on your computer. Lyrics searches send the information listed in section 3 to LRCLIB.</p></div>
+   <p>Download progress and installation records are stored locally. Partial model files may be kept so downloads can resume. The Mac installer removes its temporary downloads on normal exit. The Windows installer ordinarily clears staging files and may retain them for repair if rollback fails. Cancelled or interrupted add-on setup can leave unused runtime files. Uninstalling the local tool keeps shared and custom models.</p>
+  </section>
+
+  <section class="sec" id="en-6">
+   <h2><span class="num y">6</span>Sharing</h2>
+   <p>We do not sell or rent user data. The extension processes captured audio, the full lyrics you provide, and subtitle projects on your device. Lyrics searches send search terms and app identification to LRCLIB as described in section 3.</p>
+   <p>LyriLayer uses information received from Google APIs in accordance with the Chrome Web Store User Data Policy, including its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>.</p>
+  </section>
+
+  <section class="sec" id="en-7">
+   <h2><span class="num">7</span>Children</h2>
+   <p>The extension is not directed at children. Sections 1 to 6 explain how it handles data.</p>
+  </section>
+
+  <section class="sec" id="en-8">
+   <h2><span class="num r">8</span>Changes</h2>
+   <p>If this policy changes, this page and the "Last updated" date above will be updated.</p>
+  </section>
+
+  <section class="sec" id="en-9">
+   <h2><span class="num y">9</span>Contact</h2>
+   <div class="contact contact-stacked"><p>If you have questions about this Privacy Policy or how LyriLayer handles data, please email us at the address below. We use your email address and the contents of your message to handle and reply to your inquiry.</p><a class="btn" href="mailto:lyricsuite.dev@gmail.com">lyricsuite.dev@gmail.com</a></div>
+   <p>GitHub Pages hosts this privacy page. When you visit it, GitHub logs and stores your IP address for security purposes. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">See GitHub Pages’ data collection information</a>.</p>
+  </section>
+
+ </div>
+</div>
+</article>
+
+<article id="ja" lang="ja" data-l="ja">
+<header class="shell dochero">
+ <div>
+  <p class="eyebrow">ドキュメント</p>
+  <h1>プライバシーポリシー</h1>
+  <p class="lead">このポリシーでは、伴唱字幕 LyriLayer（以下「本拡張機能」）と LyricEngine が扱うデータ、その保存場所、ほかに送信されるかどうかを説明します。</p>
+  <p class="updated">最終更新：2026年11月26日</p>
+ </div>
+ <div class="deco" aria-hidden="true"><img src="../assets/icon.svg" alt="" width="132" height="132"><span class="wline"><i></i></span><span class="wline s"><i></i></span></div>
+</header>
+<div class="shell docgrid">
+ <aside class="toc"><details><summary>このページの内容</summary><ol>
+  <li><a href="#ja-1"><span class="n">1</span>扱うデータ</a></li>
+  <li><a href="#ja-2"><span class="n">2</span>権限と用途</a></li>
+  <li><a href="#ja-3"><span class="n">3</span>第三者サービス：LRCLIB</a></li>
+  <li><a href="#ja-4"><span class="n">4</span>LyricEngine</a></li>
+  <li><a href="#ja-5"><span class="n">5</span>保存と削除</a></li>
+  <li><a href="#ja-6"><span class="n">6</span>データの共有</a></li>
+  <li><a href="#ja-7"><span class="n">7</span>子どもについて</a></li>
+  <li><a href="#ja-8"><span class="n">8</span>ポリシーの変更</a></li>
+  <li><a href="#ja-9"><span class="n">9</span>お問い合わせ</a></li>
+ </ol></details></aside>
+ <div class="doc">
+  <p class="kplabel">概要</p>
+  <ul class="keypoints">
+   <li><strong>アカウント不要</strong>分析、追跡、広告のコードはありません。</li>
+   <li><strong>音声はアップロードしない</strong>同じパソコン上の LyricEngine（ローカルツール）だけで処理します。</li>
+   <li><strong>作品はブラウザに保存</strong>字幕データ、曲ライブラリ、設定はすべてローカルにあります。</li>
+   <li><strong>歌詞検索時に LRCLIB へ接続</strong>曲名、アーティスト名、アプリの識別情報を送信します。ローカルツールはインストール用ファイル、実行環境、モデルの取得時に別途接続します。</li>
+  </ul>
+
+  <section class="sec" id="ja-flow">
+   <p class="kplabel">データの流れ</p>
+   <figure class="flow">
+    <div class="pc"><span class="pclabel">あなたのパソコン</span>
+     <div class="node"><b>LyricEngine</b><small>ローカルツール（タイミング合わせ）</small></div>
+     <div class="arrow"><span>音声・歌詞<br>タイミング</span></div>
+     <div class="node"><b>伴唱字幕 LyriLayer</b><small>YouTube タブ上の拡張機能</small></div>
+    </div>
+    <div class="arrow out"><span>曲名、アーティスト名、アプリ識別情報</span></div>
+    <div class="node ext"><b>LRCLIB</b><small>公開歌詞データベース</small></div>
+    <figcaption>音声はパソコン内で処理します。この図は歌詞検索時の LRCLIB への接続を示しています。</figcaption>
+   </figure>
+  </section>
+
+  <section class="sec" id="ja-1">
+   <h2><span class="num">1</span>扱うデータ</h2>
+   <div class="datacards">
+    <div class="dc"><h3>タブの音声 <span class="chip ok">アップロードしない</span></h3><dl>
+     <dt>取得するとき</dt><dd>AI 作成を始め、タブ音声の共有に同意した後のみ</dd>
+     <dt>用途</dt><dd>LyricEngine で歌詞のタイミングを合わせる</dd>
+     <dt>保存・送信先</dt><dd>同じパソコン上の LyricEngine にのみ送信。処理中はパソコンに一時保存（第 5 節を参照）</dd></dl></div>
+    <div class="dc"><h3>貼り付け・読み込み・採用した歌詞 <span class="chip local">ブラウザに保存</span></h3><dl>
+     <dt>取得するとき</dt><dd>歌詞を入力したとき</dd>
+     <dt>用途</dt><dd>字幕の作成</dd>
+     <dt>保存・送信先</dt><dd>ブラウザのローカルストレージに保存し、LyricEngine に渡します</dd></dl></div>
+    <div class="dc"><h3>動画タイトルと動画 ID <span class="chip out">曲名・アーティスト名を LRCLIB へ</span></h3><dl>
+     <dt>取得するとき</dt><dd>字幕パネルは現在の YouTube 動画のタイトルを読み取り、動画 URL から ID を取得します。</dd>
+     <dt>用途</dt><dd>タイトルから曲名とアーティスト名を推定します。内容を確認・修正して歌詞を検索できます。動画 ID は、対応する字幕データをブラウザに保存し、開き直すために使います。</dd>
+     <dt>保存・送信先</dt><dd>動画 ID はブラウザ内に保存します。検索時に送信するデータは第 3 節を参照してください。</dd></dl></div>
+    <div class="dc"><h3>字幕データ、曲ライブラリ、個人の読み方辞書、設定 <span class="chip local">ブラウザに保存</span></h3><dl>
+     <dt>取得するとき</dt><dd>作成・編集したとき</dd>
+     <dt>用途</dt><dd>後で開き直す、編集する、書き出すため</dd>
+     <dt>保存・送信先</dt><dd>ブラウザのローカルストレージにのみ保存</dd></dl></div>
+   </div>
+   <p>LyriLayer は Chrome の閲覧履歴の一覧を読み取りません。</p>
+   <div class="callout ok"><span class="tag">なし</span><p>本拡張機能は名前、メールアドレス、アカウントを求めません。分析、追跡、エラー報告、広告のコードも一切含まれていません。</p></div>
+  </section>
+
+  <section class="sec" id="ja-2">
+   <h2><span class="num r">2</span>権限と用途</h2>
+   <dl class="perms">
+    <div><dt>youtube.com 上で実行</dt><dd>プレーヤー上に字幕パネルとカラオケ字幕を表示し、歌詞検索の候補を出すために動画タイトルを読み取ります。</dd></div>
+    <div><dt>タブ音声のキャプチャ、オフスクリーン文書<br><code>tabCapture</code> <code>offscreen</code></dt><dd>同意を得た後、現在のタブの音声をキャプチャして変換します。処理中も動画を見続けられます。</dd></div>
+    <div><dt>ローカルプログラムとの通信<br><code>nativeMessaging</code></dt><dd>音声と歌詞を同じパソコン上の LyricEngine に渡し、タイミングの結果を受け取ります。</dd></div>
+    <div><dt>ストレージ<br><code>storage</code></dt><dd>字幕データと設定をブラウザ内に保存します。</dd></div>
+    <div><dt>現在のタブ、右クリックメニュー<br><code>activeTab</code> <code>contextMenus</code></dt><dd>ツールバーのボタンを押したときに現在の YouTube タブを操作し、「このタブの AI 作業を取り消す」メニューを提供します。</dd></div>
+    <div><dt>lrclib.net への接続</dt><dd>歌詞の検索（第 3 節を参照）。</dd></div>
+   </dl>
+   <p>Chrome のタブ共有では映像トラックも渡されます。LyriLayer はそのトラックで現在の YouTube タブが選ばれたことを確認します。処理に使うのは音声だけで、映像フレームを作業ファイルに書き込んだりローカルブリッジに送ったりすることはありません。</p>
+  </section>
+
+  <section class="sec" id="ja-3">
+   <h2><span class="num y">3</span>第三者サービス：LRCLIB</h2>
+   <p>歌詞画面で検索するか、曲を確認して検索すると、拡張機能は公開歌詞データベース <a href="https://lrclib.net/">LRCLIB</a>へ接続します。一部の AI 作成手順でもこの検索を行います。</p>
+   <div class="cards">
+    <div class="card tr"><h3>送信するもの</h3><ul class="marks send"><li>曲名とアーティスト名</li><li>本拡張機能の名前、バージョン、公式サイトの URL（識別用）</li><li>一般的なネットワーク接続情報</li></ul></div>
+    <div class="card tg"><h3>送信しないもの</h3><ul class="marks no"><li>Cookie と参照元 URL</li><li>作成に使う音声</li><li>入力した歌詞</li></ul></div>
+   </div>
+   <p>これらの情報の扱いは、LRCLIB 自身のポリシーに従います。</p>
+  </section>
+
+  <section class="sec" id="ja-4">
+   <h2><span class="num">4</span>LyricEngine（ローカルツール）</h2>
+   <p>LyricEngine 0.14.0 は同じパソコン上で音声を認識し、入力した歌詞のタイミングを合わせます。拡張機能は Chrome の Native Messaging 経由でローカルブリッジと通信します。ブリッジは許可された拡張機能からの接続を受け付けます。</p>
+   <ul>
+    <li>Mac のインストールと更新では、本サイトと GitHub Releases からツール、ポータブル Python、FFmpeg を取得します。基本実行環境と、任意のボーカル分離および NextFire の実行環境は、PyPI の固定バージョンのパッケージを使用します。</li>
+    <li>Windows x64 のオフライン候補パッケージには、ツール、ポータブル Python、FFmpeg、基本 CPU 実行環境用の wheel が含まれます。基本ツールは同梱ファイルから導入します。任意のボーカル分離用の実行環境パッケージは PyPI から取得します。</li>
+    <li>モデルのダウンロードを選ぶと、Qwen、Mac 用 Whisper MLX、NextFire は Hugging Face から、Windows 用 Whisper は OpenAI のモデル配信元から、htdemucs は Meta の Demucs 配信元から取得します。</li>
+    <li>NextFire のダウンロード前に明示的な同意を求めます。同意したモデルとリビジョンをパソコン内に記録し、リビジョンが変わる場合は再度確認します。</li>
+   </ul>
+   <p>ダウンロード先には、IP アドレス、要求したファイルやパッケージなどの接続情報が伝わります。楽曲の処理はパソコン内で行います。ダウンロードの要求に音声、入力した歌詞、作品は含まれません。</p>
+  </section>
+
+  <section class="sec" id="ja-5">
+   <h2><span class="num r">5</span>保存と削除</h2>
+   <div class="cards">
+    <div class="card tb"><h3>字幕データと設定</h3><p>ブラウザに保存され、拡張機能の中で削除できます。本拡張機能を削除すると一緒に消えます。残したい作品は、先に書き出してバックアップしてください。</p></div>
+    <div class="card ty"><h3>処理用の一時ファイル</h3><p>音声と処理中に作られるファイル（変換後の音声、分離したボーカル、認識結果、ログ）は、システムの一時フォルダに保存されます。</p>
+     <p class="sub">削除されるとき</p><ul class="marks del"><li>次の作業を始めたとき</li><li>「清除本次音訊」（今回の音声を消去）を押したとき</li><li>そのタブを閉じる、またはほかのページに移ったとき</li><li>LyricEngine が正常に終了したとき</li></ul>
+     <p class="sub">残るとき</p><ul class="marks keep"><li>作業を取り消したとき（やり直せるように）</li><li>プログラムが強制終了されたとき。システムが一時フォルダを片付けるまで残ることがあります</li></ul></div>
+   </div>
+   <div class="callout"><span class="tag">端末内のデータ</span><p>タブの音声、入力した歌詞、字幕データは、拡張機能とローカルツールが同じパソコン上で処理・保存します。歌詞の検索時は、第 3 節に記載した情報を LRCLIB に送信します。</p></div>
+   <p>ダウンロードの進捗とインストール記録はパソコン内に保存されます。未完了のモデルファイルは再開のために残ることがあります。Mac ではインストーラーの正常終了時に一時ダウンロードを削除します。Windows では通常、作業用の一時ファイルを削除しますが、復元に失敗した場合は修復用に残ることがあります。追加機能のインストールが中止・中断された場合も、未使用の実行環境ファイルが残ることがあります。ローカルツールのアンインストール後も、共有モデルとカスタムモデルは保持されます。</p>
+  </section>
+
+  <section class="sec" id="ja-6">
+   <h2><span class="num y">6</span>データの共有</h2>
+   <p>ユーザーデータを販売・貸与することはありません。取得した音声、入力した歌詞の全文、字幕データは端末内で処理します。歌詞を検索すると、第 3 節のとおり、検索条件とアプリの識別情報を LRCLIB に送信します。</p>
+   <p>LyriLayer は Google API から取得した情報を、<a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">利用制限（Limited Use）の要件</a>を含む Chrome ウェブストアのユーザーデータポリシーに従って利用します。</p>
+  </section>
+
+  <section class="sec" id="ja-7">
+   <h2><span class="num">7</span>子どもについて</h2>
+   <p>本拡張機能は子ども向けに作られたものではありません。データの取り扱いについては第 1 節から第 6 節をご覧ください。</p>
+  </section>
+
+  <section class="sec" id="ja-8">
+   <h2><span class="num r">8</span>ポリシーの変更</h2>
+   <p>このポリシーを変更した場合は、このページと上の「最終更新」の日付を更新します。</p>
+  </section>
+
+  <section class="sec" id="ja-9">
+   <h2><span class="num y">9</span>お問い合わせ</h2>
+   <div class="contact contact-stacked"><p>このプライバシーポリシーや LyriLayer のデータの取り扱いについてご質問がある場合は、下記のメールアドレスまでご連絡ください。いただいたメールアドレスと本文は、お問い合わせへの対応と返信に使用します。</p><a class="btn" href="mailto:lyricsuite.dev@gmail.com">lyricsuite.dev@gmail.com</a></div>
+   <p>このプライバシーポリシーは GitHub Pages で公開しています。本ページを閲覧すると、GitHub はセキュリティのために閲覧者の IP アドレスを記録・保存します。<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages のデータ収集について</a>。</p>
+  </section>
+
+ </div>
+</div>
+</article>
+</main>
+
+<footer class="sitefoot"><div class="shell">
+ <p class="fbrand"><img class="mark" src="../assets/icon.svg" alt="" width="22" height="22">LyriLayer</p>
+</div></footer>
+</body>
+</html>
